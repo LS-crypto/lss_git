@@ -9,10 +9,15 @@ __pycache__/
 node_modules/
 web/frontend/dist/
 
-# Environment & secrets
+# Environment & secrets (never commit real keys/passwords)
 .env
-*.env
+.env.*
 !.env.example
+*.local
+secrets/
+*.pem
+*.key
+*credentials*
 
 # Database
 web/backend/data/*.db
