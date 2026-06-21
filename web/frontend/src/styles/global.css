@@ -1,0 +1,40 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Segoe UI', 'Microsoft YaHei', sans-serif;
+  background: #0b1220;
+  color: #e8edf5;
+  min-height: 100vh;
+}
+
+a {
+  color: #5dade2;
+  text-decoration: none;
+}
+
+.page {
+  padding: 20px;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.card {
+  background: #141e30;
+  border: 1px solid #243047;
+  border-radius: 12px;
+  padding: 16px;
+}
+
+.badge-stop { color: #e74c3c; }
+.badge-run { color: #2ecc71; }
+.badge-pause { color: #f39c12; }
+
+.readonly-tip {
+  color: #95a5a6;
+  font-size: 13px;
+  margin-top: 8px;
+}

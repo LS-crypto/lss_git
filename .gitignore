@@ -1,0 +1,39 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Node
+node_modules/
+web/frontend/dist/
+
+# Environment & secrets
+.env
+*.env
+!.env.example
+
+# Database
+web/backend/data/*.db
+
+# IDE
+.vs/
+.vscode/
+*.uvguix.*
+*.user
+
+# Keil MDK build outputs
+MDK-ARM/Basketball_Score1/
+*.lst
+*.o
+*.d
+*.crf
+*.htm
+*.lnp
+*.dep
+*.map
+*.axf
+*.hex
+*.elf
+*.bin
